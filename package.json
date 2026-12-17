@@ -1,0 +1,46 @@
+{
+  "name": "zen-bridge",
+  "version": "0.2.1",
+  "description": "Local loopback gateway exposing OpenCode Zen models to OpenAI-, Anthropic-, and Codex-compatible clients, including Claude Code tool calling.",
+  "license": "MIT",
+  "author": "owais786019",
+  "type": "module",
+  "bin": {
+    "zen": "./src/cli.ts",
+    "zen-bridge": "./src/cli.ts"
+  },
+  "files": [
+    "src",
+    "assets/zen-template-v251.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "bun src/cli.ts start",
+    "zen": "bun src/cli.ts",
+    "zen-bridge": "bun src/cli.ts",
+    "build": "bun build src/cli.ts --compile --outfile dist/zen"
+  },
+  "keywords": [
+    "opencode",
+    "zen",
+    "claude-code",
+    "anthropic",
+    "openai",
+    "codex",
+    "proxy",
+    "gateway",
+    "bun"
+  ],
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/owais786019/zen.git"
+  },
+  "homepage": "https://github.com/owais786019/zen#readme",
+  "bugs": {
+    "url": "https://github.com/owais786019/zen/issues"
+  }
+}
